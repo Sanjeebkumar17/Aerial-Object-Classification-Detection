@@ -1,0 +1,6 @@
+{
+  "model_name": "mobilenet_v2",
+  "checkpoint_path": "C:\\Users\\giris\\OneDrive\\Desktop\\Aerial Object Classification & Detection\\models\\mobilenet_v2_best.pth",
+  "test_accuracy": 1.0,
+  "f1_score": 1.0
+}

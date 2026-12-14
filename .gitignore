@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.yolo_config/
+runs/
+data/
+models/*.pth
+models/*.pt
+!models/.gitkeep
+reports/*.png
+reports/*.json
+reports/*.md
+!reports/.gitkeep
+.ipynb_checkpoints/
